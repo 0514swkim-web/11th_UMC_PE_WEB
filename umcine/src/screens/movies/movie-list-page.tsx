@@ -21,7 +21,7 @@ export async function MovieListPage({ page }: MovieListPageProps) {
 
   return (
     <div className="mx-auto max-w-[1200px] px-6 py-10">
-      <h1 className="mb-6 text-2xl font-bold">영화 목록</h1>
+      <h1 className="mb-6 text-2xl font-bold">지금 인기 있는 영화</h1>
 
       {!data ? (
         <p className="py-20 text-center text-sm text-red-600">
@@ -49,7 +49,7 @@ export async function MovieListPage({ page }: MovieListPageProps) {
 export function MovieListLoading() {
   return (
     <div className="mx-auto max-w-[1200px] px-6 py-10">
-      <h1 className="mb-6 text-2xl font-bold">영화 목록</h1>
+      <h1 className="mb-6 text-2xl font-bold">지금 인기 있는 영화</h1>
       <p className="py-20 text-center text-sm text-gray-500">
         영화 목록을 불러오는 중이에요.
       </p>
